@@ -20,7 +20,7 @@
 - Improved error handling in scraping 
 
 # 0.2.0
-| Time | 2020 February |
+| Time | 2020 March |
 |------|--------------------|
 
 ### Planned Features
@@ -35,7 +35,7 @@
 - Based on usage patterns and average daily usage 
 
 # 0.3.0
-| Time | 2020 Apr |
+| Time | 2020 May |
 |------|--------------------|
 
 ### Planned Features
@@ -45,7 +45,7 @@
 - Website
 
 # 0.4.0 
-| Time | 2020 May |
+| Time | 2020 June |
 |------|--------------------|
 
 ### Planned Features
